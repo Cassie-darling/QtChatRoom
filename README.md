@@ -4,6 +4,7 @@
 - 姓名 / 学号：许龙奇 / 2024414290337
 - 开发环境：Qt 6.11.2 (MinGW 13.1.0 64-bit) + CMake 3.30 + Windows 10/11
 - 工程类型：subdirs（common / server / client 三个子工程，CMake 组织）
+- GitHub 仓库：<https://github.com/Cassie-darling/QtChatRoom>
 
 ## 一、功能一览
 
