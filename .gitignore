@@ -1,0 +1,23 @@
+# 构建产物
+build/
+build-*/
+out/
+**/CMakeFiles/
+cmake-build-*/
+
+# Qt Creator / IDE
+*.user
+*.user.*
+CMakeLists.txt.user*
+.vs/
+.vscode/
+.idea/
+
+# 运行期生成
+logs/
+*.log
+!docs/server-log-sample.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
